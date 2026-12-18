@@ -1,0 +1,8 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { @apply bg-soft text-ink antialiased; }
+.card { @apply rounded-xl border border-slate-200/80 bg-white p-5 shadow-[0_1px_2px_rgba(24,59,86,.05)]; }
+.btn { @apply inline-flex items-center justify-center rounded-lg bg-navy px-4 py-2 text-sm font-medium text-white transition hover:bg-royal focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-royal; }
+.btn-o { @apply inline-flex items-center justify-center rounded-lg border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-navy transition hover:border-royal hover:text-royal; }
+.inp { @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm outline-none focus:border-royal focus:ring-2 focus:ring-royal/20; }
+.tag { @apply rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-600; }
+@media print { aside, header, .noprint { display: none !important; } main { padding: 0 !important; } }
